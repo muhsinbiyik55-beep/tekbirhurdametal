@@ -14,6 +14,9 @@ FIRMA = {
     "il": "Mersin",
     "posta": "33140",
     "gtm": "",          # GTM-XXXX gelince yazılacak
+    "aw": "AW-18630831182",                       # Google Ads 814-826-8447 (muhsinbiyik55)
+    "aw_tel": "AW-18630831182/D48MCJLL6ModEM7Y77NF",   # Telefon Tiklama
+    "aw_wa": "AW-18630831182/8_2bCJXL6ModEM7Y77NF",    # WhatsApp Tiklama
     "gsc": "",          # Search Console doğrulama kodu
 }
 

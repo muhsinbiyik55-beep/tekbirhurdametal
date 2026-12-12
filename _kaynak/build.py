@@ -206,6 +206,10 @@ def sayfa(yol, baslik, aciklama, govde, ld=None, aktif="", oncelik="0.6", gorsel
         g = FIRMA["gtm"]
         gtm_bas = f"<script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','{g}');</script>"
         gtm_govde = f'<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={g}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>'
+    if FIRMA.get("aw"):
+        don = json.dumps({"arama_tiklama": FIRMA["aw_tel"], "whatsapp_tiklama": FIRMA["aw_wa"]})
+        gtm_bas += (f'<script async src="https://www.googletagmanager.com/gtag/js?id={FIRMA["aw"]}"></script>'
+                    f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{FIRMA['aw']}');window.TK_DON={don};</script>")
     gsc = f'<meta name="google-site-verification" content="{FIRMA["gsc"]}">' if FIRMA["gsc"] else ""
     on = ""
     if gorsel and gorsel in FOTO:
