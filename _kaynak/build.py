@@ -209,7 +209,7 @@ def sayfa(yol, baslik, aciklama, govde, ld=None, aktif="", oncelik="0.6", gorsel
     if FIRMA.get("aw"):
         don = json.dumps({"arama_tiklama": FIRMA["aw_tel"], "whatsapp_tiklama": FIRMA["aw_wa"]})
         gtm_bas += (f'<script async src="https://www.googletagmanager.com/gtag/js?id={FIRMA["aw"]}"></script>'
-                    f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{FIRMA['aw']}');window.TK_DON={don};</script>")
+                    f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{FIRMA['aw']}');"+(f"gtag('config','{FIRMA['ga4']}');" if FIRMA.get('ga4') else '')+f"window.TK_DON={don};</script>")
     gsc = f'<meta name="google-site-verification" content="{FIRMA["gsc"]}">' if FIRMA["gsc"] else ""
     on = ""
     if gorsel and gorsel in FOTO:
