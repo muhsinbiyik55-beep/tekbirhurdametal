@@ -46,7 +46,9 @@ address{font-style:normal}
 .tk-marka__y{display:flex;flex-direction:column;line-height:1.1}
 .tk-marka__y b{font:800 1.12rem/1.1 var(--bf)}
 .tk-marka__y small{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tur2);font-weight:700;margin-top:.2rem}
-.tk-logo-img{height:48px;width:auto}
+.tk-logo-img{height:62px;width:auto}
+@media (max-width:640px){.tk-logo-img{height:50px}}
+.tk-hero__f img{object-position:40% 50%}
 .tk-nav ul{display:flex;gap:.2rem}
 .tk-nav a{display:block;padding:.5rem .75rem;border-radius:10px;color:var(--lac);text-decoration:none;font:600 .95rem/1.2 var(--bf)}
 .tk-nav a:hover,.tk-nav a[aria-current]{background:var(--tur-a);color:var(--tur2)}

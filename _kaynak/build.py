@@ -177,6 +177,7 @@ def ust(aktif):
 </div></header>'''
 
 def alt():
+    SIMGE_HTML = '<img class="tk-mark" src="/apple-touch-icon.png" width="44" height="44" alt="">' if (KAY / "foto" / "simge.png").exists() else LOGO_SVG
     t = "".join(f'<li><a href="{url(x["slug"])}">{h(x["ad"])}</a></li>' for x in TURLER[:8])
     i = "".join(f'<li><a href="{url(x["slug"])}">{h(x["ad"])} hurdacı</a></li>' for x in ILCELER)
     s = "".join(f'<li><a href="{url(x["slug"])}">{h(x["ad"])}</a></li>' for x in HIZMETLER)
@@ -185,7 +186,7 @@ def alt():
 <div><h2>Hurdanız mı var? Adresinize gelelim.</h2><p>Ne olduğunu kısaca anlatın ya da fotoğraf gönderin; Mersin'in neresinde olursanız olun gün ve saati birlikte belirleyelim.</p></div>
 <div class="tk-cagri__b">{ara(yer="cagri")}{wa(yer="cagri")}</div></div></section>
 <footer class="tk-alt"><div class="tk-kap tk-alt__ic">
-<div class="tk-alt__k"><a class="tk-marka tk-marka--acik" href="/">{LOGO_SVG}<span class="tk-marka__y"><b>{h(FIRMA["ad"])}</b><small>Mersin · Hurda Alımı</small></span></a>
+<div class="tk-alt__k"><a class="tk-marka tk-marka--acik" href="/">{SIMGE_HTML}<span class="tk-marka__y"><b>{h(FIRMA["ad"])}</b><small>Mersin · Hurda Alımı</small></span></a>
 <p>Mersin'in tüm ilçelerinde evden, iş yerinden, şantiyeden ve seradan metal hurda alımı.</p>
 <address>{S_KONUM}<span>{h(ADRES_TAM)}</span></address>
 <p><a href="tel:{TEL}" data-olay="arama_tiklama" data-yer="alt">{S_TEL}{h(TELG)}</a></p></div>
@@ -316,7 +317,7 @@ def guven_seridi():
 
 # ------------------------------------------------------------------ sayfalar
 def ana_sayfa():
-    hero_img = foto("hero", "Hurdacının apartman önünde hurda teslim aldığı an (temsili görsel)", "(max-width: 900px) 100vw, 58vw", once=True, sinif="tk-hero__img")
+    hero_img = foto("hero", "Hurdacı, apartman önünde çamaşır makinesi, bakır boru ve profil hurdasını kamyonete yüklüyor (temsili görsel)", "(max-width: 900px) 100vw, 58vw", once=True, sinif="tk-hero__img")
     govde = f'''<section class="tk-hero"><div class="tk-hero__f">{hero_img}</div><div class="tk-kap tk-hero__ic">
 <div class="tk-hero__y">
 <span class="tk-rozet tk-rozet--parla">Toroslar merkezli · Mersin geneli</span>
